@@ -7,6 +7,7 @@
 
 #### 🌱 Latest projects
 
+- [SirUli/homeassistant-arcane-agent-app](https://github.com/SirUli/homeassistant-arcane-agent-app) - 
 - [SirUli/semantic-release-plugin-force-publish](https://github.com/SirUli/semantic-release-plugin-force-publish) - Allows to force a release through semantic release
 - [SirUli/homeassistant-ollama-addon](https://github.com/SirUli/homeassistant-ollama-addon) - A Home Assistant App (ex addon) to provide Ollama for AI
 - [SirUli/ansibleunsafetext](https://github.com/SirUli/ansibleunsafetext) - Sample Repository to share code for https://github.com/ansible/ansible/issues/82414
@@ -16,11 +17,10 @@
 - [SirUli/FHEM-TALKTO](https://github.com/SirUli/FHEM-TALKTO) - Interactive Chatbot for FHEM
 - [SirUli/Task-Examples](https://github.com/SirUli/Task-Examples) - A couple examples for Makuna/Task (https://github.com/Makuna/Task)
 - [SirUli/ESP8266-WittyCloud-ESP12-ArduinoDemo](https://github.com/SirUli/ESP8266-WittyCloud-ESP12-ArduinoDemo) - ESP8266 Witty Cloud Demo using Arduino
-- [SirUli/Grill-Temperature-ESP8266-MAX6675](https://github.com/SirUli/Grill-Temperature-ESP8266-MAX6675) - A Grill Temperature Sensor utilizing the MAX6675 connected to an ESP866 / ESP-01
 
 #### 🔭 Recent Releases
 
-- [SirUli/homeassistant-ollama-addon](https://github.com/SirUli/homeassistant-ollama-addon) ([v2.2.43](https://github.com/SirUli/homeassistant-ollama-addon/releases/tag/v2.2.43), 1 day ago) - A Home Assistant App (ex addon) to provide Ollama for AI
+- [SirUli/homeassistant-ollama-addon](https://github.com/SirUli/homeassistant-ollama-addon) ([v2.2.43](https://github.com/SirUli/homeassistant-ollama-addon/releases/tag/v2.2.43), 2 days ago) - A Home Assistant App (ex addon) to provide Ollama for AI
 - [SirUli/semantic-release-plugin-force-publish](https://github.com/SirUli/semantic-release-plugin-force-publish) ([v1.0.0](https://github.com/SirUli/semantic-release-plugin-force-publish/releases/tag/v1.0.0), 3 weeks ago) - Allows to force a release through semantic release
 
 #### 🔨 Recent Pull Requests
@@ -54,8 +54,8 @@
 
 #### ⭐ Recent Stars
 
-- [JayPokale/Chisle](https://github.com/JayPokale/Chisle) - Cut your AI coding agent&#39;s token bill on three axes: terse prose, YAGNI-first code, and tool-output compression. Claude Code, Pi, Cursor, Codex, Gemini &#43; 8 more. Zero deps, published benchmarks including the runs it loses. (1 day ago)
-- [Nutlope/hallmark](https://github.com/Nutlope/hallmark) - Anti-AI-slop design skill for Claude Code, Cursor, and Codex. (5 days ago)
+- [JayPokale/Chisle](https://github.com/JayPokale/Chisle) - Cut your AI coding agent&#39;s token bill on three axes: terse prose, YAGNI-first code, and tool-output compression. Claude Code, Pi, Cursor, Codex, Gemini &#43; 8 more. Zero deps, published benchmarks including the runs it loses. (2 days ago)
+- [Nutlope/hallmark](https://github.com/Nutlope/hallmark) - Anti-AI-slop design skill for Claude Code, Cursor, and Codex. (6 days ago)
 - [adamoberley/HABirdDashboard](https://github.com/adamoberley/HABirdDashboard) - A live bird collage card for your Home Assistant dashboard. (1 month ago)
 - [aaddrick/building-with-decision-models](https://github.com/aaddrick/building-with-decision-models) - Unofficial skill for building with decision models (Jev, Clef, pplx-decider, ai_decide, Ollama): typed decisions, calibrated confidence, provider differences, and prior art sorted by implementation shape. (1 month ago)
 - [storytold/lightcraft](https://github.com/storytold/lightcraft) - LightCraft: An open-source non-destructive photo editor written from scratch in pure Rust (1 month ago)
