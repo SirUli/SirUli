@@ -2,12 +2,13 @@
 
 #### 👷 Recent Contributions
 
-- [SirUli/semantic-release-plugin-force-publish](https://github.com/SirUli/semantic-release-plugin-force-publish) - Allows to force a release through semantic release (3 weeks ago)
+- [SirUli/home-assistant-app-arcane](https://github.com/SirUli/home-assistant-app-arcane) - Provides the arcane container manager (and the agent for it) for Home Assistant as an app (1 day ago)
+- [SirUli/semantic-release-plugin-force-publish](https://github.com/SirUli/semantic-release-plugin-force-publish) - Allows to force a release through semantic release (4 weeks ago)
 - [SirUli/homeassistant-ollama-addon](https://github.com/SirUli/homeassistant-ollama-addon) - A Home Assistant App (ex addon) to provide Ollama for AI (3 months ago)
 
 #### 🌱 Latest projects
 
-- [SirUli/homeassistant-arcane-agent-app](https://github.com/SirUli/homeassistant-arcane-agent-app) - 
+- [SirUli/home-assistant-app-arcane](https://github.com/SirUli/home-assistant-app-arcane) - Provides the arcane container manager (and the agent for it) for Home Assistant as an app
 - [SirUli/semantic-release-plugin-force-publish](https://github.com/SirUli/semantic-release-plugin-force-publish) - Allows to force a release through semantic release
 - [SirUli/homeassistant-ollama-addon](https://github.com/SirUli/homeassistant-ollama-addon) - A Home Assistant App (ex addon) to provide Ollama for AI
 - [SirUli/ansibleunsafetext](https://github.com/SirUli/ansibleunsafetext) - Sample Repository to share code for https://github.com/ansible/ansible/issues/82414
@@ -20,17 +21,18 @@
 
 #### 🔭 Recent Releases
 
-- [SirUli/homeassistant-ollama-addon](https://github.com/SirUli/homeassistant-ollama-addon) ([v2.2.43](https://github.com/SirUli/homeassistant-ollama-addon/releases/tag/v2.2.43), 2 days ago) - A Home Assistant App (ex addon) to provide Ollama for AI
-- [SirUli/semantic-release-plugin-force-publish](https://github.com/SirUli/semantic-release-plugin-force-publish) ([v1.0.0](https://github.com/SirUli/semantic-release-plugin-force-publish/releases/tag/v1.0.0), 3 weeks ago) - Allows to force a release through semantic release
+- [SirUli/home-assistant-app-arcane](https://github.com/SirUli/home-assistant-app-arcane) ([v3.2.1](https://github.com/SirUli/home-assistant-app-arcane/releases/tag/v3.2.1), 1 day ago) - Provides the arcane container manager (and the agent for it) for Home Assistant as an app
+- [SirUli/homeassistant-ollama-addon](https://github.com/SirUli/homeassistant-ollama-addon) ([v2.2.43](https://github.com/SirUli/homeassistant-ollama-addon/releases/tag/v2.2.43), 3 days ago) - A Home Assistant App (ex addon) to provide Ollama for AI
+- [SirUli/semantic-release-plugin-force-publish](https://github.com/SirUli/semantic-release-plugin-force-publish) ([v1.0.0](https://github.com/SirUli/semantic-release-plugin-force-publish/releases/tag/v1.0.0), 4 weeks ago) - Allows to force a release through semantic release
 
 #### 🔨 Recent Pull Requests
 
-- [ci: fix self-release plugin config](https://github.com/SirUli/semantic-release-plugin-force-publish/pull/14) on [SirUli/semantic-release-plugin-force-publish](https://github.com/SirUli/semantic-release-plugin-force-publish) (3 weeks ago)
-- [README rewrite and self-release with the plugin](https://github.com/SirUli/semantic-release-plugin-force-publish/pull/13) on [SirUli/semantic-release-plugin-force-publish](https://github.com/SirUli/semantic-release-plugin-force-publish) (3 weeks ago)
-- [Scoped package name, README, self-release](https://github.com/SirUli/semantic-release-plugin-force-publish/pull/12) on [SirUli/semantic-release-plugin-force-publish](https://github.com/SirUli/semantic-release-plugin-force-publish) (3 weeks ago)
-- [ci: upload coverage to GitHub Code Quality](https://github.com/SirUli/semantic-release-plugin-force-publish/pull/11) on [SirUli/semantic-release-plugin-force-publish](https://github.com/SirUli/semantic-release-plugin-force-publish) (3 weeks ago)
-- [ci: post coverage report as PR comment](https://github.com/SirUli/semantic-release-plugin-force-publish/pull/10) on [SirUli/semantic-release-plugin-force-publish](https://github.com/SirUli/semantic-release-plugin-force-publish) (3 weeks ago)
-- [build(deps): update vitest 5, add vite, yarn 4.18.1; npm trusted publishing](https://github.com/SirUli/semantic-release-plugin-force-publish/pull/9) on [SirUli/semantic-release-plugin-force-publish](https://github.com/SirUli/semantic-release-plugin-force-publish) (3 weeks ago)
+- [ci: fix self-release plugin config](https://github.com/SirUli/semantic-release-plugin-force-publish/pull/14) on [SirUli/semantic-release-plugin-force-publish](https://github.com/SirUli/semantic-release-plugin-force-publish) (4 weeks ago)
+- [README rewrite and self-release with the plugin](https://github.com/SirUli/semantic-release-plugin-force-publish/pull/13) on [SirUli/semantic-release-plugin-force-publish](https://github.com/SirUli/semantic-release-plugin-force-publish) (4 weeks ago)
+- [Scoped package name, README, self-release](https://github.com/SirUli/semantic-release-plugin-force-publish/pull/12) on [SirUli/semantic-release-plugin-force-publish](https://github.com/SirUli/semantic-release-plugin-force-publish) (4 weeks ago)
+- [ci: upload coverage to GitHub Code Quality](https://github.com/SirUli/semantic-release-plugin-force-publish/pull/11) on [SirUli/semantic-release-plugin-force-publish](https://github.com/SirUli/semantic-release-plugin-force-publish) (4 weeks ago)
+- [ci: post coverage report as PR comment](https://github.com/SirUli/semantic-release-plugin-force-publish/pull/10) on [SirUli/semantic-release-plugin-force-publish](https://github.com/SirUli/semantic-release-plugin-force-publish) (4 weeks ago)
+- [build(deps): update vitest 5, add vite, yarn 4.18.1; npm trusted publishing](https://github.com/SirUli/semantic-release-plugin-force-publish/pull/9) on [SirUli/semantic-release-plugin-force-publish](https://github.com/SirUli/semantic-release-plugin-force-publish) (4 weeks ago)
 - [feat: Authentication via API Keys and move home](https://github.com/SirUli/homeassistant-ollama-addon/pull/311) on [SirUli/homeassistant-ollama-addon](https://github.com/SirUli/homeassistant-ollama-addon) (5 months ago)
 - [fix: Add /dev/kfd to list of devices for rocm](https://github.com/SirUli/homeassistant-ollama-addon/pull/310) on [SirUli/homeassistant-ollama-addon](https://github.com/SirUli/homeassistant-ollama-addon) (5 months ago)
 - [Add many Heatpumps to HeatPumpType.md](https://github.com/heishamon/HeishaMon/pull/783) on [heishamon/HeishaMon](https://github.com/heishamon/HeishaMon) (10 months ago)
@@ -54,16 +56,16 @@
 
 #### ⭐ Recent Stars
 
-- [JayPokale/Chisle](https://github.com/JayPokale/Chisle) - Cut your AI coding agent&#39;s token bill on three axes: terse prose, YAGNI-first code, and tool-output compression. Claude Code, Pi, Cursor, Codex, Gemini &#43; 8 more. Zero deps, published benchmarks including the runs it loses. (2 days ago)
-- [Nutlope/hallmark](https://github.com/Nutlope/hallmark) - Anti-AI-slop design skill for Claude Code, Cursor, and Codex. (6 days ago)
+- [jodur/mcp-addon-postgresql-homeassistant](https://github.com/jodur/mcp-addon-postgresql-homeassistant) - PostgreSQL MCP Server for Home Assistant - Database access via Model Context Protocol (today)
+- [dominikamann/ha-machine-learning-based-pv-forecast](https://github.com/dominikamann/ha-machine-learning-based-pv-forecast) - Home Assistant PV forecast that learns from your own history – no tilt, azimuth or kWp needed. Per plant and total, 30 min to 72 h, Energy dashboard and evcc. (1 day ago)
+- [JayPokale/Chisle](https://github.com/JayPokale/Chisle) - Cut your AI coding agent&#39;s token bill on three axes: terse prose, YAGNI-first code, and tool-output compression. Claude Code, Pi, Cursor, Codex, Gemini &#43; 8 more. Zero deps, published benchmarks including the runs it loses. (3 days ago)
+- [Nutlope/hallmark](https://github.com/Nutlope/hallmark) - Anti-AI-slop design skill for Claude Code, Cursor, and Codex. (1 week ago)
 - [adamoberley/HABirdDashboard](https://github.com/adamoberley/HABirdDashboard) - A live bird collage card for your Home Assistant dashboard. (1 month ago)
 - [aaddrick/building-with-decision-models](https://github.com/aaddrick/building-with-decision-models) - Unofficial skill for building with decision models (Jev, Clef, pplx-decider, ai_decide, Ollama): typed decisions, calibrated confidence, provider differences, and prior art sorted by implementation shape. (1 month ago)
-- [storytold/lightcraft](https://github.com/storytold/lightcraft) - LightCraft: An open-source non-destructive photo editor written from scratch in pure Rust (1 month ago)
+- [storytold/lightcraft](https://github.com/storytold/lightcraft) - LightCraft: An open-source non-destructive photo editor written from scratch in pure Rust (2 months ago)
 - [n-IA-hane/esphome-intercom](https://github.com/n-IA-hane/esphome-intercom) - VoIP Stack for Home Assistant and ESPHome: SIP audio/video calls, dashboard phones, ESP32 intercoms, ring groups, trunks and call routing through HA automations. (2 months ago)
 - [conorbronsdon/avoid-ai-writing](https://github.com/conorbronsdon/avoid-ai-writing) - Skill that audits and rewrites content to remove AI writing patterns. Use it with your favorite agents including Claude Code, OpenClaw, Codex, and Hermes. (2 months ago)
-- [ostat/vacuum-hose-adapter-openscad](https://github.com/ostat/vacuum-hose-adapter-openscad) - OpenScad vacuum hose adapter generator (2 months ago)
-- [IamBlum/pm-copilot](https://github.com/IamBlum/pm-copilot) - A co-pilot for Claude that learns how you work and runs your weekly PM overhead: morning brief, weekly prep, open loops, and self-improvement. Tool-agnostic; runs in Claude Cowork or Claude Code. (3 months ago)
-- [mikopp/homeassistant-innova-hrds](https://github.com/mikopp/homeassistant-innova-hrds) - Home Assistant (HACS) integration for the hej.luft HRDS&#43; dehumidifier: local control and monitoring over Modbus TCP, no cloud (3 months ago)
+- [ostat/vacuum-hose-adapter-openscad](https://github.com/ostat/vacuum-hose-adapter-openscad) - OpenScad vacuum hose adapter generator (3 months ago)
 
 #### ❤️ These awesome people sponsor me (thank you!)
 
