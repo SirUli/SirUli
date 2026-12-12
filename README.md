@@ -2,7 +2,7 @@
 
 #### 👷 Recent Contributions
 
-- [SirUli/home-assistant-app-arcane](https://github.com/SirUli/home-assistant-app-arcane) - Provides the arcane container manager (and the agent for it) for Home Assistant as an app (4 days ago)
+- [SirUli/home-assistant-app-arcane](https://github.com/SirUli/home-assistant-app-arcane) - Provides the arcane container manager (and the agent for it) for Home Assistant as an app (1 day ago)
 - [SirUli/semantic-release-plugin-force-publish](https://github.com/SirUli/semantic-release-plugin-force-publish) - Allows to force a release through semantic release (1 month ago)
 - [SirUli/homeassistant-ollama-addon](https://github.com/SirUli/homeassistant-ollama-addon) - A Home Assistant App (ex addon) to provide Ollama for AI (4 months ago)
 
@@ -21,8 +21,8 @@
 
 #### 🔭 Recent Releases
 
-- [SirUli/home-assistant-app-arcane](https://github.com/SirUli/home-assistant-app-arcane) ([v3.2.1](https://github.com/SirUli/home-assistant-app-arcane/releases/tag/v3.2.1), 4 days ago) - Provides the arcane container manager (and the agent for it) for Home Assistant as an app
-- [SirUli/homeassistant-ollama-addon](https://github.com/SirUli/homeassistant-ollama-addon) ([v2.2.43](https://github.com/SirUli/homeassistant-ollama-addon/releases/tag/v2.2.43), 6 days ago) - A Home Assistant App (ex addon) to provide Ollama for AI
+- [SirUli/home-assistant-app-arcane](https://github.com/SirUli/home-assistant-app-arcane) ([v3.3.1](https://github.com/SirUli/home-assistant-app-arcane/releases/tag/v3.3.1), 1 day ago) - Provides the arcane container manager (and the agent for it) for Home Assistant as an app
+- [SirUli/homeassistant-ollama-addon](https://github.com/SirUli/homeassistant-ollama-addon) ([v2.2.44](https://github.com/SirUli/homeassistant-ollama-addon/releases/tag/v2.2.44), 1 day ago) - A Home Assistant App (ex addon) to provide Ollama for AI
 - [SirUli/semantic-release-plugin-force-publish](https://github.com/SirUli/semantic-release-plugin-force-publish) ([v1.0.0](https://github.com/SirUli/semantic-release-plugin-force-publish/releases/tag/v1.0.0), 1 month ago) - Allows to force a release through semantic release
 
 #### 🔨 Recent Pull Requests
@@ -56,11 +56,11 @@
 
 #### ⭐ Recent Stars
 
-- [isaiahdw/nerves_system_smt1019](https://github.com/isaiahdw/nerves_system_smt1019) - Nerves system for the ELC SMT1019 Wall Tablet (today)
-- [haade-administrator/haade_panel_s504](https://github.com/haade-administrator/haade_panel_s504) - connect haade panel s504 to home assistant via mqtt (1 day ago)
-- [jodur/mcp-addon-postgresql-homeassistant](https://github.com/jodur/mcp-addon-postgresql-homeassistant) - PostgreSQL MCP Server for Home Assistant - Database access via Model Context Protocol (3 days ago)
-- [dominikamann/ha-machine-learning-based-pv-forecast](https://github.com/dominikamann/ha-machine-learning-based-pv-forecast) - Home Assistant PV forecast that learns from your own history – no tilt, azimuth or kWp needed. Per plant and total, 30 min to 72 h, Energy dashboard and evcc. (4 days ago)
-- [JayPokale/Chisle](https://github.com/JayPokale/Chisle) - Cut your AI coding agent&#39;s token bill on three axes: terse prose, YAGNI-first code, and tool-output compression. Claude Code, Pi, Cursor, Codex, Gemini &#43; 8 more. Zero deps, published benchmarks including the runs it loses. (6 days ago)
+- [isaiahdw/nerves_system_smt1019](https://github.com/isaiahdw/nerves_system_smt1019) - Nerves system for the ELC SMT1019 Wall Tablet (2 days ago)
+- [haade-administrator/haade_panel_s504](https://github.com/haade-administrator/haade_panel_s504) - connect haade panel s504 to home assistant via mqtt (3 days ago)
+- [jodur/mcp-addon-postgresql-homeassistant](https://github.com/jodur/mcp-addon-postgresql-homeassistant) - PostgreSQL MCP Server for Home Assistant - Database access via Model Context Protocol (5 days ago)
+- [dominikamann/ha-machine-learning-based-pv-forecast](https://github.com/dominikamann/ha-machine-learning-based-pv-forecast) - Home Assistant PV forecast that learns from your own history – no tilt, azimuth or kWp needed. Per plant and total, 30 min to 72 h, Energy dashboard and evcc. (6 days ago)
+- [JayPokale/Chisle](https://github.com/JayPokale/Chisle) - Cut your AI coding agent&#39;s token bill on three axes: terse prose, YAGNI-first code, and tool-output compression. Claude Code, Pi, Cursor, Codex, Gemini &#43; 8 more. Zero deps, published benchmarks including the runs it loses. (1 week ago)
 - [Nutlope/hallmark](https://github.com/Nutlope/hallmark) - Anti-AI-slop design skill for Claude Code, Cursor, and Codex. (1 week ago)
 - [adamoberley/HABirdDashboard](https://github.com/adamoberley/HABirdDashboard) - A live bird collage card for your Home Assistant dashboard. (1 month ago)
 - [aaddrick/building-with-decision-models](https://github.com/aaddrick/building-with-decision-models) - Unofficial skill for building with decision models (Jev, Clef, pplx-decider, ai_decide, Ollama): typed decisions, calibrated confidence, provider differences, and prior art sorted by implementation shape. (2 months ago)
