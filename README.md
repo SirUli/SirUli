@@ -21,13 +21,13 @@
 
 #### 🔭 Recent Releases
 
-- [SirUli/home-assistant-app-arcane](https://github.com/SirUli/home-assistant-app-arcane) ([v3.4.1](https://github.com/SirUli/home-assistant-app-arcane/releases/tag/v3.4.1), 1 day ago) - Provides the arcane container manager (and the agent for it) for Home Assistant as an app
-- [SirUli/homeassistant-ollama-addon](https://github.com/SirUli/homeassistant-ollama-addon) ([v2.2.47](https://github.com/SirUli/homeassistant-ollama-addon/releases/tag/v2.2.47), 2 days ago) - A Home Assistant App (ex addon) to provide Ollama for AI
-- [SirUli/semantic-release-plugin-force-publish](https://github.com/SirUli/semantic-release-plugin-force-publish) ([v1.0.1](https://github.com/SirUli/semantic-release-plugin-force-publish/releases/tag/v1.0.1), 3 days ago) - Allows to force a release through semantic release
+- [SirUli/home-assistant-app-arcane](https://github.com/SirUli/home-assistant-app-arcane) ([v3.4.2](https://github.com/SirUli/home-assistant-app-arcane/releases/tag/v3.4.2), 1 day ago) - Provides the arcane container manager (and the agent for it) for Home Assistant as an app
+- [SirUli/homeassistant-ollama-addon](https://github.com/SirUli/homeassistant-ollama-addon) ([v2.2.47](https://github.com/SirUli/homeassistant-ollama-addon/releases/tag/v2.2.47), 3 days ago) - A Home Assistant App (ex addon) to provide Ollama for AI
+- [SirUli/semantic-release-plugin-force-publish](https://github.com/SirUli/semantic-release-plugin-force-publish) ([v1.0.1](https://github.com/SirUli/semantic-release-plugin-force-publish/releases/tag/v1.0.1), 4 days ago) - Allows to force a release through semantic release
 
 #### 🔨 Recent Pull Requests
 
-- [build(deps): bump vite from 8.4.2 to 8.4.4 and yarn from 4.18.1 to 4.19.0](https://github.com/SirUli/semantic-release-plugin-force-publish/pull/23) on [SirUli/semantic-release-plugin-force-publish](https://github.com/SirUli/semantic-release-plugin-force-publish) (3 days ago)
+- [build(deps): bump vite from 8.4.2 to 8.4.4 and yarn from 4.18.1 to 4.19.0](https://github.com/SirUli/semantic-release-plugin-force-publish/pull/23) on [SirUli/semantic-release-plugin-force-publish](https://github.com/SirUli/semantic-release-plugin-force-publish) (4 days ago)
 - [ci: fix self-release plugin config](https://github.com/SirUli/semantic-release-plugin-force-publish/pull/14) on [SirUli/semantic-release-plugin-force-publish](https://github.com/SirUli/semantic-release-plugin-force-publish) (1 month ago)
 - [README rewrite and self-release with the plugin](https://github.com/SirUli/semantic-release-plugin-force-publish/pull/13) on [SirUli/semantic-release-plugin-force-publish](https://github.com/SirUli/semantic-release-plugin-force-publish) (1 month ago)
 - [Scoped package name, README, self-release](https://github.com/SirUli/semantic-release-plugin-force-publish/pull/12) on [SirUli/semantic-release-plugin-force-publish](https://github.com/SirUli/semantic-release-plugin-force-publish) (1 month ago)
