@@ -2,7 +2,7 @@
 
 #### 👷 Recent Contributions
 
-- [SirUli/home-assistant-app-arcane](https://github.com/SirUli/home-assistant-app-arcane) - Provides the arcane container manager (and the agent for it) for Home Assistant as an app (4 days ago)
+- [SirUli/home-assistant-app-arcane](https://github.com/SirUli/home-assistant-app-arcane) - Provides the arcane container manager (and the agent for it) for Home Assistant as an app (1 day ago)
 - [SirUli/semantic-release-plugin-force-publish](https://github.com/SirUli/semantic-release-plugin-force-publish) - Allows to force a release through semantic release (1 month ago)
 - [SirUli/homeassistant-ollama-addon](https://github.com/SirUli/homeassistant-ollama-addon) - A Home Assistant App (ex addon) to provide Ollama for AI (4 months ago)
 
@@ -21,8 +21,8 @@
 
 #### 🔭 Recent Releases
 
-- [SirUli/homeassistant-ollama-addon](https://github.com/SirUli/homeassistant-ollama-addon) ([v2.2.48](https://github.com/SirUli/homeassistant-ollama-addon/releases/tag/v2.2.48), today) - A Home Assistant App (ex addon) to provide Ollama for AI
-- [SirUli/home-assistant-app-arcane](https://github.com/SirUli/home-assistant-app-arcane) ([v3.4.2](https://github.com/SirUli/home-assistant-app-arcane/releases/tag/v3.4.2), 4 days ago) - Provides the arcane container manager (and the agent for it) for Home Assistant as an app
+- [SirUli/home-assistant-app-arcane](https://github.com/SirUli/home-assistant-app-arcane) ([v3.5.0](https://github.com/SirUli/home-assistant-app-arcane/releases/tag/v3.5.0), 1 day ago) - Provides the arcane container manager (and the agent for it) for Home Assistant as an app
+- [SirUli/homeassistant-ollama-addon](https://github.com/SirUli/homeassistant-ollama-addon) ([v2.2.48](https://github.com/SirUli/homeassistant-ollama-addon/releases/tag/v2.2.48), 1 day ago) - A Home Assistant App (ex addon) to provide Ollama for AI
 - [SirUli/semantic-release-plugin-force-publish](https://github.com/SirUli/semantic-release-plugin-force-publish) ([v1.0.1](https://github.com/SirUli/semantic-release-plugin-force-publish/releases/tag/v1.0.1), 1 week ago) - Allows to force a release through semantic release
 
 #### 🔨 Recent Pull Requests
