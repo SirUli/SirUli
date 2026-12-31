@@ -2,7 +2,7 @@
 
 #### 👷 Recent Contributions
 
-- [SirUli/home-assistant-app-arcane](https://github.com/SirUli/home-assistant-app-arcane) - Provides the arcane container manager (and the agent for it) for Home Assistant as an app (1 day ago)
+- [SirUli/home-assistant-app-arcane](https://github.com/SirUli/home-assistant-app-arcane) - Provides the arcane container manager (and the agent for it) for Home Assistant as an app (today)
 - [SirUli/semantic-release-plugin-force-publish](https://github.com/SirUli/semantic-release-plugin-force-publish) - Allows to force a release through semantic release (1 month ago)
 - [SirUli/homeassistant-ollama-addon](https://github.com/SirUli/homeassistant-ollama-addon) - A Home Assistant App (ex addon) to provide Ollama for AI (4 months ago)
 
@@ -21,13 +21,13 @@
 
 #### 🔭 Recent Releases
 
-- [SirUli/home-assistant-app-arcane](https://github.com/SirUli/home-assistant-app-arcane) ([v3.5.1](https://github.com/SirUli/home-assistant-app-arcane/releases/tag/v3.5.1), 1 day ago) - Provides the arcane container manager (and the agent for it) for Home Assistant as an app
-- [SirUli/homeassistant-ollama-addon](https://github.com/SirUli/homeassistant-ollama-addon) ([v2.2.48](https://github.com/SirUli/homeassistant-ollama-addon/releases/tag/v2.2.48), 5 days ago) - A Home Assistant App (ex addon) to provide Ollama for AI
+- [SirUli/home-assistant-app-arcane](https://github.com/SirUli/home-assistant-app-arcane) ([v3.6.0](https://github.com/SirUli/home-assistant-app-arcane/releases/tag/v3.6.0), today) - Provides the arcane container manager (and the agent for it) for Home Assistant as an app
+- [SirUli/homeassistant-ollama-addon](https://github.com/SirUli/homeassistant-ollama-addon) ([v2.2.48](https://github.com/SirUli/homeassistant-ollama-addon/releases/tag/v2.2.48), 6 days ago) - A Home Assistant App (ex addon) to provide Ollama for AI
 - [SirUli/semantic-release-plugin-force-publish](https://github.com/SirUli/semantic-release-plugin-force-publish) ([v1.0.1](https://github.com/SirUli/semantic-release-plugin-force-publish/releases/tag/v1.0.1), 1 week ago) - Allows to force a release through semantic release
 
 #### 🔨 Recent Pull Requests
 
-- [fix: remove the 24-hour Renovate release delay](https://github.com/SirUli/home-assistant-app-arcane/pull/9) on [SirUli/home-assistant-app-arcane](https://github.com/SirUli/home-assistant-app-arcane) (1 day ago)
+- [fix: remove the 24-hour Renovate release delay](https://github.com/SirUli/home-assistant-app-arcane/pull/9) on [SirUli/home-assistant-app-arcane](https://github.com/SirUli/home-assistant-app-arcane) (2 days ago)
 - [build(deps): bump vite from 8.4.2 to 8.4.4 and yarn from 4.18.1 to 4.19.0](https://github.com/SirUli/semantic-release-plugin-force-publish/pull/23) on [SirUli/semantic-release-plugin-force-publish](https://github.com/SirUli/semantic-release-plugin-force-publish) (1 week ago)
 - [ci: fix self-release plugin config](https://github.com/SirUli/semantic-release-plugin-force-publish/pull/14) on [SirUli/semantic-release-plugin-force-publish](https://github.com/SirUli/semantic-release-plugin-force-publish) (1 month ago)
 - [README rewrite and self-release with the plugin](https://github.com/SirUli/semantic-release-plugin-force-publish/pull/13) on [SirUli/semantic-release-plugin-force-publish](https://github.com/SirUli/semantic-release-plugin-force-publish) (1 month ago)
@@ -56,7 +56,7 @@
 
 #### ⭐ Recent Stars
 
-- [isaiahdw/nerves_system_smt1019](https://github.com/isaiahdw/nerves_system_smt1019) - Nerves system for the ELC SMT1019 Wall Tablet (2 weeks ago)
+- [isaiahdw/nerves_system_smt1019](https://github.com/isaiahdw/nerves_system_smt1019) - Nerves system for the ELC SMT1019 Wall Tablet (3 weeks ago)
 - [haade-administrator/haade_panel_s504](https://github.com/haade-administrator/haade_panel_s504) - connect haade panel s504 to home assistant via mqtt (3 weeks ago)
 - [jodur/mcp-addon-postgresql-homeassistant](https://github.com/jodur/mcp-addon-postgresql-homeassistant) - PostgreSQL MCP Server for Home Assistant - Database access via Model Context Protocol (3 weeks ago)
 - [dominikamann/ha-machine-learning-based-pv-forecast](https://github.com/dominikamann/ha-machine-learning-based-pv-forecast) - Home Assistant PV forecast that learns from your own history – no tilt, azimuth or kWp needed. Per plant and total, 30 min to 72 h, Energy dashboard and evcc. (3 weeks ago)
